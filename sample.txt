@@ -1,0 +1,31 @@
+OOP stands for Object-Oriented Programming.
+
+It is a programming paradigm based on objects and classes.
+
+A class is like a blueprint that defines properties and behaviors.
+
+An object is an instance of a class.
+
+The four main principles of OOP are Encapsulation, Inheritance, Polymorphism, and Abstraction.
+
+Encapsulation means hiding internal details and protecting data inside a class.
+
+Inheritance allows a class to reuse properties and methods from another class.
+
+Polymorphism means the same method can behave differently in different situations.
+
+Abstraction means showing only important features and hiding implementation details.
+
+For example, a Car class can have properties like speed and color, and methods like drive and stop.
+
+OOP helps make code reusable, organized, and easier to maintain.
+
+In Python, everything is an object including integers, strings, and functions.
+
+A constructor is a special method used to initialize objects in a class.
+
+Method overriding is when a child class changes the behavior of a method from the parent class.
+
+Method overloading is simulating multiple methods with the same name but different parameters (not natively supported in Python).
+
+OOP is widely used in software development, game development, and large systems.
